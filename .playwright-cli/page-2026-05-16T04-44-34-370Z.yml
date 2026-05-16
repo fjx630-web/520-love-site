@@ -1,0 +1,63 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e6]:
+      - paragraph [ref=e7]: 2026.05.20
+      - heading "妈妈，我们爱你" [level=1] [ref=e8]
+      - paragraph [ref=e9]: 520 不是一个普通的日子，是爸爸和宝贝想认真告诉妈妈：你一直是我们这个家最温柔、最珍贵的光。
+      - link "打开这封爱的信" [ref=e10] [cursor=pointer]:
+        - /url: "#letter"
+    - generic [ref=e12]:
+      - paragraph [ref=e13]: 爸爸写给妈妈
+      - heading "谢谢你，把日子过成了家" [level=2] [ref=e14]
+      - generic [ref=e15]:
+        - paragraph [ref=e16]: 亲爱的，520 快乐。
+        - paragraph [ref=e17]: 平日里我一心扑在工作上，早出晚归，很少能顾及家里，家里所有的温暖与安稳，全都是你在用心维系。
+        - paragraph [ref=e18]: 一日三餐的烟火热气，家里琐碎的大小事务，全都由你细心打理。最让我心疼的，是你日复一日用心陪着孩子成长，清晨打理起居，白天陪伴玩耍，耐心辅导功课，安抚孩子的小情绪，夜里还要细心照看，把孩子照顾得无微不至。带娃的熬累、居家的琐碎，你都悄悄藏在心底，默默扛下所有辛苦。
+        - paragraph [ref=e19]: 你一边把小家打理得温馨舒心，一边还处处体谅我的忙碌，包容我的疲惫，无条件支持我的工作，做我最安心最踏实的后盾。
+        - paragraph [ref=e20]: 平平淡淡的日常，因为有你才满是温柔。谢谢你倾尽心力，把琐碎生活酿成暖意，把寻常烟火完完整整过成了最安心的家。往后余生，我多顾家多陪伴，用心呵护你，和你一起守护我们温暖的小日子，岁岁年年，温柔相守。
+        - paragraph [ref=e21]: 爱你的爸爸
+    - generic [ref=e23]:
+      - generic [ref=e24]:
+        - paragraph [ref=e25]: 宝贝写给妈妈
+        - heading "妈妈，你的怀抱最温暖" [level=2] [ref=e26]
+      - generic [ref=e27]:
+        - text: "520"
+        - paragraph [ref=e28]: 亲爱的妈妈，520 快乐呀～
+        - paragraph [ref=e29]: 从小到大，我最喜欢扑进你的怀里撒娇，你的怀抱永远是最温暖最安心的地方。谢谢你一直细心陪着我长大，耐心包容我的小脾气，事事都把我放在第一位，把所有温柔和偏爱都给了我。
+        - paragraph [ref=e30]: 我会乖乖长大，多笑给你看，多亲亲你。
+        - paragraph [ref=e31]: 妈妈，520 快乐。我和爸爸都超级爱你。
+    - generic [ref=e33]:
+      - paragraph [ref=e34]: 我们的回忆
+      - heading "这些瞬间，都因为你而闪闪发光" [level=2] [ref=e35]
+      - generic [ref=e36]:
+        - article [ref=e37]:
+          - img "妈妈抱着宝贝在花园里微笑" [ref=e38]
+          - paragraph [ref=e39]: 你抱着他的时候，我也被幸福抱住了。
+        - article [ref=e40]:
+          - img "一家三口在庭院里微笑合影" [ref=e41]
+          - paragraph [ref=e42]: 家的样子，就是你在我们身边。
+        - article [ref=e43]:
+          - img "妈妈站在海边观景台前微笑" [ref=e44]
+          - paragraph [ref=e45]: 我最喜欢的风景，是你自然笑起来的样子。
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: 520 承诺
+      - heading "以后每个平凡日子，我们都认真爱你" [level=2] [ref=e49]
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - text: "01"
+          - heading "爸爸承诺" [level=3] [ref=e52]
+          - paragraph [ref=e53]: 多分担家里的事，多听你说话，多挣钱，也多把爱做到生活里。
+        - generic [ref=e54]:
+          - text: "02"
+          - heading "宝贝承诺" [level=3] [ref=e55]
+          - paragraph [ref=e56]: 健康快乐地长大，把最甜的笑容、最软的抱抱，都留给妈妈。
+        - generic [ref=e57]:
+          - text: "03"
+          - heading "我们承诺" [level=3] [ref=e58]
+          - paragraph [ref=e59]: 不只在 520 爱你，也在每个普通清晨、每个疲惫夜晚、每个明天爱你。
+    - generic [ref=e61]:
+      - paragraph [ref=e62]: 最后，想认真告诉你
+      - heading "妈妈，520 快乐" [level=2] [ref=e63]
+      - paragraph [ref=e64]: 你不是一个人在辛苦，你是我们这个家最珍贵的人。爸爸爱你，宝贝也爱你。今天爱你，明天爱你，以后的每一天都爱你。
+      - generic [ref=e65]: 爱你的爸爸和宝贝
+  - button "回到顶部" [ref=e66] [cursor=pointer]: ↑
